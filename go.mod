@@ -6,7 +6,7 @@ require (
 	github.com/go-co-op/gocron/v2 v2.22.0
 	github.com/go-playground/validator/v10 v10.30.5
 	github.com/goccy/go-yaml v1.19.2
-	github.com/gookit/config/v2 v2.2.9
+	github.com/gookit/config/v2 v2.2.10
 	github.com/prometheus-community/pro-bing v0.9.1
 	github.com/traefik/traefik/v3 v3.5.0
 	go.uber.org/zap v1.28.0
@@ -43,7 +43,7 @@ require (
 	github.com/google/go-querystring v1.1.0 // indirect
 	github.com/google/gofuzz v1.2.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/gookit/goutil v0.8.0 // indirect
+	github.com/gookit/goutil v0.8.6 // indirect
 	github.com/gorilla/mux v1.8.1 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.27.1 // indirect
 	github.com/hashicorp/go-version v1.7.0 // indirect
